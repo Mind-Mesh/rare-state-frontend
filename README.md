@@ -1,36 +1,101 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🧠 Rare State — Landing Page
 
-## Getting Started
+![Next.js](https://img.shields.io/badge/framework-next.js-black)
+![TypeScript](https://img.shields.io/badge/language-typescript-blue)
+![Status](https://img.shields.io/badge/status-in--development-orange)
+![License](https://img.shields.io/badge/license-private-lightgrey)
 
-First, run the development server:
+> A minimal landing page for Rare State — a mental health platform focused on real-time support and AI-driven insights.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🌟 Overview
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+This repository contains the public-facing landing page for **Rare State**.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+The purpose of this project is to:
+- establish an early web presence  
+- communicate the product vision  
+- provide a simple, clean entry point for future users  
 
-## Learn More
+The application itself is being developed in a separate private repository.
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🎯 Purpose
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+This landing page is intentionally minimal.
 
-## Deploy on Vercel
+It is designed to:
+- introduce the concept behind Rare State  
+- communicate that the product is actively being built  
+- provide a foundation for future updates and user engagement  
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🛠️ Tech Stack
+
+- Next.js (App Router)  
+- TypeScript  
+- Tailwind CSS  
+
+---
+
+## 🧱 Structure
+
+The page is built using a simple component-based layout:
+
+- Hero  
+- About  
+- Vision  
+- Status  
+- Footer  
+
+The design prioritizes:
+- clarity  
+- accessibility  
+- calm, minimal aesthetics  
+
+---
+
+## 🚧 Current Status
+
+Rare State is currently in development.
+
+This landing page will evolve as the product progresses, with future updates potentially including:
+- early access signup  
+- product previews  
+- feature highlights  
+
+---
+
+## 🧭 Relationship to Main Application
+
+This repository does **not** contain the core application logic.
+
+The full Rare State system (backend, data modeling, and future AI components) is being developed separately.
+
+---
+
+## ❤️ About Rare State
+
+Rare State is being designed as a system that helps users better understand their emotional patterns over time.
+
+The long-term vision includes:
+- structured journaling  
+- behavioral pattern tracking  
+- AI-driven insights (planned)  
+- real-time support tools (planned)  
+
+---
+
+## 📄 License
+
+All rights reserved. This project is not licensed for public use.
+
+---
+
+## 👤 Author
+
+**Brice Nelson**  
+🌐 <https://www.devbybrice.com>
